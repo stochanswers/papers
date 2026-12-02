@@ -11,6 +11,15 @@ The dynamics of epidemics are poorly understood with, typically, the general pop
 
 [A teachers guide to the modelling of epidemics](./epiteach.pdf)
 
+## Nuclear
+
+[The Hypergeometric and Neutron probability distributions](https://zenodo.org/records/24755519)
+
+<details>
+<summary>Abstract</summary>
+The Neutron probability distribution is a discrete probability distribution with finite support that is typically skewed. Tables of such distributions for spontaneous and induced fission were fitted by the Hypergeometric distribution.
+</details>
+
 ## Affine returns
 
 [Affine returns on Bernoulli trials in finance](./affine.pdf)
